@@ -2,8 +2,14 @@
 
 Prosta aplikacja demonstrująca:
 - **Frontend**: React (Vite) serwowany przez nginx
-- **Backend**: NestJS zwracający mockowy JSON
-- **Docker Compose**: jeden komendą uruchamia wszystko
+- **Backend**: NestJS + TypeORM + PostgreSQL
+- **Docker Compose**: jedną komendą uruchamia wszystko lokalnie
+
+## Produkcja
+
+**https://frontend-production-b183.up.railway.app**
+
+Hostowane na [Railway](https://railway.app): frontend + backend + PostgreSQL jako osobne serwisy.
 
 ---
 
@@ -55,7 +61,7 @@ W Windows Explorer wejdź do folderu `DockerTest`, kliknij prawym przyciskiem my
 
 Możesz też otworzyć PowerShell/CMD i wpisać:
 ```powershell
-cd C:\Users\pawel\Documents\DockerTest
+cd C:\ścieżka\do\DockerTest
 ```
 
 ### 2. Uruchom aplikację jedną komendą
